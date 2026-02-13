@@ -6,3 +6,4 @@ function getname(name)
 {
     return name;
 }
+
